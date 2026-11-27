@@ -2,50 +2,23 @@
   "has_active_deal": true,
   "deals": [
     {
-      "brand": "Jocko GO",
-      "product_name": "Jocko GO Energy Drink",
-      "deal_price": "$1",
-      "deal_dates": "8/27 \u2013 8/30",
-      "limit": "6 item maximum",
-      "details": "Limited time offer on select flavors",
-      "image_url": "https://www.vitaminshoppe.com/jockogo.jpg"
-    },
-    {
       "brand": "C4",
       "product_name": "C4 Energy Drink",
       "deal_price": "$1",
-      "deal_dates": "8/27 \u2013 8/30",
+      "deal_dates": "Weekend",
       "limit": "6 item maximum",
-      "details": "Special weekend pricing",
-      "image_url": "https://www.vitaminshoppe.com/c4.jpg"
+      "details": "$1 drinks weekend special on featured energy drink.",
+      "image_url": "https://www.example.com/c4-energy-drink.jpg"
     },
     {
       "brand": "Ghost",
       "product_name": "Ghost Energy Drink",
-      "deal_price": "$1",
-      "deal_dates": "8/27 \u2013 8/30",
-      "limit": "6 item maximum",
-      "details": "One-time purchase limit",
-      "image_url": "https://www.vitaminshoppe.com/ghost.jpg"
-    },
-    {
-      "brand": "Ryse",
-      "product_name": "Ryse Energy Drink",
-      "deal_price": "$1",
-      "deal_dates": "8/27 \u2013 8/30",
-      "limit": "6 item maximum",
-      "details": "Available in select stores",
-      "image_url": "https://www.vitaminshoppe.com/ryse.jpg"
-    },
-    {
-      "brand": "Rockstar",
-      "product_name": "Rockstar Energy Drink",
       "deal_price": "$2",
-      "deal_dates": "8/27 \u2013 8/30",
-      "limit": "No limit",
-      "details": "Companion deal on selected flavors",
-      "image_url": "https://www.vitaminshoppe.com/rockstar.jpg"
+      "deal_dates": "Weekend",
+      "limit": "6 item maximum",
+      "details": "Companion deal for Ghost Energy drink at a special price.",
+      "image_url": "https://www.example.com/ghost-energy-drink.jpg"
     }
   ],
-  "updated_at": "2026-11-26T21:08:08.888309"
+  "updated_at": "2026-11-27T20:49:35.066812"
 }

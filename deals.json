@@ -1,15 +1,5 @@
 {
-  "has_active_deal": true,
-  "deals": [
-    {
-      "brand": "BUM Energy",
-      "product_name": "BUM Energy Drink",
-      "deal_price": "$1",
-      "deal_dates": "12/3 \u2013 12/6",
-      "limit": "6 item maximum",
-      "details": "",
-      "image_url": "https://rstatic.locations.vitaminshoppe.com/domain/5781_2240_44_DollarWeekend_BUM_120326_Rio.jpg"
-    }
-  ],
-  "updated_at": "2026-12-04T20:28:27.272742"
+  "has_active_deal": false,
+  "updated_at": "2026-12-11T05:32:12.272652",
+  "deals": []
 }
